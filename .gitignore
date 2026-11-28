@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# exported chats and anything that might hold a token
+discord-exports/
+.env
+*.token
