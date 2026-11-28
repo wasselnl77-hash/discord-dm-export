@@ -565,7 +565,6 @@ def parse_date(value: str) -> datetime:
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        prog="discord_dm_export",
         description="Export your Discord DMs and group DMs to .txt files (read-only). "
         "Run with no arguments for the interactive app.",
     )

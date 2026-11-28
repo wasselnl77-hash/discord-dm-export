@@ -42,7 +42,24 @@ files it wrote:
 ```
 
 Keys: `↑↓`/`j k` move, `space` pick, `a` all, `n` none, `g`/`G` top/bottom,
-`enter` export, `q` quit, `ctrl+c` abort.
+`enter` export, `q` quit, `ctrl+c` abort, `?` token help.
+
+## Install as `dme`
+
+It's one file with no dependencies, so a symlink is the whole install:
+
+```bash
+ln -s "$PWD/discord_dm_export.py" ~/.local/bin/dme
+```
+
+Then just:
+
+```bash
+dme
+```
+
+`~/.local/bin` is on `PATH` on most distros. If it isn't, add
+`export PATH="$HOME/.local/bin:$PATH"` to your shell rc.
 
 ## Also a plain CLI
 
